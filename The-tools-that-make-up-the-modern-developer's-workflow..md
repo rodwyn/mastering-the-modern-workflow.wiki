@@ -1,6 +1,7 @@
 # Git 
 
 > Allows us to collaborate with other developers.
+
 > Keep track of how our files change over time.
 
 ## What is Git?
