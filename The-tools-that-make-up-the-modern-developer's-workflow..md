@@ -14,7 +14,7 @@
 
 ### History
 
-Git keeps track of every change we make to a project 
+Git keeps track of every change we make to a project files.
 
 ### Collaboration 
 
